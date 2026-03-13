@@ -1,0 +1,6 @@
+crawl4ai
+groq
+pydantic
+python-dotenv
+pandas
+aiohttp
